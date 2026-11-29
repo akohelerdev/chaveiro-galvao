@@ -20,7 +20,7 @@ const FAQ: React.FC<FAQProps> = ({ isDark = true, items = FAQ_ITEMS }) => {
           {items.map((item, index) => (
             <details
               key={index}
-              name="rm-faq"
+              {...({ name: 'rm-faq' } as any)}
               open={index === 0}
               className="modern-faq border border-white/5 bg-slate-950/40 backdrop-blur-sm rounded-2xl overflow-hidden transition-all duration-300 hover:border-brand-orange/30 group"
             >
