@@ -47,7 +47,7 @@ const EmergencyLockoutBanner: React.FC<EmergencyLockoutBannerProps> = ({
             Ficou trancado <span className="text-amber-400">para fora?</span>
           </h2>
           <p className="text-gray-300 text-base md:text-lg font-medium leading-relaxed mb-6">
-            Não force a fechadura nem tente arrombar. Nosso técnico chega até você com equipamento pantográfico profissional para abrir sua porta ou veículo sem nenhum dano.
+            Não force a fechadura nem tente arrombar. Nosso técnico chega até você com equipamento profissional para abrir sua porta ou veículo sem nenhum dano.
           </p>
 
           <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-semibold text-gray-200">
