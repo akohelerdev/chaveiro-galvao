@@ -42,9 +42,6 @@ export const AberturaVeiculosHero: React.FC = () => {
                 {COMPANY_INFO.city.toUpperCase()}
               </span>
             </h1>
-            <p className="text-gray-200 text-sm sm:text-base md:text-lg max-w-xl font-medium leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
-              Trancou a chave dentro do carro ou no porta-malas? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Atendimento de emergência rápido no seu endereço.
-            </p>
 
           </m.div>
         </div>
@@ -61,6 +58,9 @@ export const AberturaVeiculosHero: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="flex flex-col items-start gap-3"
           >
+            <p className="text-gray-200 text-sm sm:text-base md:text-lg max-w-xl font-medium leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] mb-1">
+              Trancou a chave dentro do carro ou no porta-malas? Abrimos seu veículo sem danificar a fechadura, sem riscar a pintura e sem amassar a porta. Atendimento de emergência rápido no seu endereço.
+            </p>
             {[
               { icon: '🔓', text: 'Sem danificar' },
               { icon: '⚡', text: 'Chegada Rápida' },
