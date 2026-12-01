@@ -159,7 +159,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
                 </div>
 
                 {/* Conteúdo do Depoimento */}
-                <div className="mb-8">
+                <div className="mb-3">
                    <p className="text-[#374151] text-sm md:text-base leading-relaxed font-medium">
                      {t.text}
                    </p>
@@ -167,7 +167,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
 
                 {/* Resposta do Proprietário (Estilo Google) */}
                 {t.ownerReply && (
-                  <div className="mt-auto pt-4">
+                  <div className="pt-1 mb-4">
                     <div className="bg-gray-50 rounded-2xl p-4 border border-gray-100">
                       <div className="flex items-start gap-3 mb-2">
                         <div className="w-8 h-8 rounded-full bg-white border border-gray-200 p-1 flex items-center justify-center overflow-hidden flex-shrink-0">
