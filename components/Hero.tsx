@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
           <div className="flex-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-sm md:text-base font-bold uppercase tracking-wider mb-6">
               <Clock className="w-4 h-4 text-amber-400" />
-              PLANTÃO 24 HORAS • CHAVE ORIGINAL COM GARANTIA
+              CHAVE ORIGINAL COM GARANTIA
             </div>
 
             <h1 className="font-bebas text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[5.5rem] font-normal leading-[0.88] tracking-tight uppercase mb-6 select-none drop-shadow-md">
