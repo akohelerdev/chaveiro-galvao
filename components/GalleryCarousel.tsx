@@ -170,14 +170,15 @@ const GalleryCarousel: React.FC<GalleryCarouselProps> = ({
         onTouchEnd={handleTouchEnd}
         onClick={() => takeControl()}
         className={`flex gap-4 overflow-x-auto hide-scrollbar py-2 px-1 rounded-2xl ${
-          userControlled
-            ? 'snap-x snap-mandatory scroll-smooth cursor-grab'
-            : 'scroll-auto cursor-pointer'
-        } ${isMouseDown ? 'cursor-grabbing' : ''}`}
+          isMouseDown
+            ? 'scroll-auto snap-none cursor-grabbing'
+            : userControlled
+              ? 'snap-x snap-mandatory scroll-smooth cursor-grab'
+              : 'scroll-auto cursor-pointer'
+        }`}
         style={{ 
           WebkitOverflowScrolling: 'touch',
-          // touchAction pan-y garante que arrastar a tela para baixo ou para cima no celular NUNCA trave a tela
-          touchAction: 'pan-y'
+          touchAction: 'pan-x pan-y'
         }}
       >
         {images.map((img, i) => {
@@ -193,7 +194,6 @@ const GalleryCarousel: React.FC<GalleryCarouselProps> = ({
               className={`w-[82vw] sm:w-[380px] md:w-[440px] lg:w-[480px] aspect-[4/3] rounded-2xl overflow-hidden flex-shrink-0 border border-white/10 shadow-lg bg-slate-900/60 relative group/item ${
                 userControlled ? 'snap-start' : ''
               }`}
-              style={{ touchAction: 'pan-y' }}
             >
               <img
                 src={sanitizedSrc}

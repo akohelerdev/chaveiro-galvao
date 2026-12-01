@@ -161,14 +161,15 @@ const Gallery: React.FC = () => {
             onTouchEnd={handleTouchEnd}
             onClick={() => takeControl()}
             className={`flex gap-6 overflow-x-auto hide-scrollbar py-4 px-1 rounded-3xl ${
-              userControlled
-                ? 'snap-x snap-mandatory scroll-smooth cursor-grab'
-                : 'scroll-auto cursor-pointer'
-            } ${isMouseDown ? 'cursor-grabbing' : ''}`}
+              isMouseDown
+                ? 'scroll-auto snap-none cursor-grabbing'
+                : userControlled
+                  ? 'snap-x snap-mandatory scroll-smooth cursor-grab'
+                  : 'scroll-auto cursor-pointer'
+            }`}
             style={{ 
               WebkitOverflowScrolling: 'touch',
-              // touchAction pan-y garante que arrastar a tela para baixo ou para cima no celular NUNCA trave a tela
-              touchAction: 'pan-y'
+              touchAction: 'pan-x pan-y'
             }}
           >
             {GALLERY_IMAGES.map((img, index) => {
@@ -184,7 +185,6 @@ const Gallery: React.FC = () => {
                   className={`flex-shrink-0 w-72 sm:w-80 md:w-96 aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative border border-white/10 bg-slate-950/60 hover:border-brand-orange/40 transition-all duration-300 ${
                     userControlled ? 'snap-start' : ''
                   }`}
-                  style={{ touchAction: 'pan-y' }}
                 >
                   <img 
                     src={sanitizedSrc} 

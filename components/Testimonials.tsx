@@ -115,7 +115,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
           className={`flex items-start gap-6 overflow-x-auto hide-scrollbar pb-6 px-1 rounded-3xl snap-x ${
             isMouseDown ? 'cursor-grabbing scroll-auto' : 'cursor-grab scroll-smooth'
           }`}
-          style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-y' }}
+          style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-x pan-y' }}
         >
           {visibleData.map((t, i) => {
             const initials = t.name.split(' ').filter(Boolean).slice(0, 2).map(n => n[0]).join('').toUpperCase();
