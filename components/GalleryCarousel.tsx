@@ -190,7 +190,7 @@ const GalleryCarousel: React.FC<GalleryCarouselProps> = ({
           return (
             <div
               key={i}
-              className={`w-64 md:w-80 aspect-[4/3] rounded-2xl overflow-hidden flex-shrink-0 border border-white/10 shadow-lg bg-slate-900/60 relative group/item ${
+              className={`w-[82vw] sm:w-[380px] md:w-[440px] lg:w-[480px] aspect-[4/3] rounded-2xl overflow-hidden flex-shrink-0 border border-white/10 shadow-lg bg-slate-900/60 relative group/item ${
                 userControlled ? 'snap-start' : ''
               }`}
               style={{ touchAction: 'pan-y' }}
@@ -198,8 +198,8 @@ const GalleryCarousel: React.FC<GalleryCarouselProps> = ({
               <img
                 src={sanitizedSrc}
                 alt={`${altPrefix} ${i + 1}`}
-                width="320"
-                height="240"
+                width="480"
+                height="360"
                 className="w-full h-full object-cover pointer-events-none transition-transform duration-500 group-hover/item:scale-105"
                 draggable="false"
                 loading="lazy"
