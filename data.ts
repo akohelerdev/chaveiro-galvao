@@ -305,3 +305,154 @@ export const MOTO_FAQ_ITEMS: FaqItem[] = [
     answer: "Sim, muitos serviços como perda total de chave, cópia, codificação, extração de chave quebrada e diagnóstico eletrônico podem ser realizados no local, conforme análise do veículo e do sistema de segurança."
   }
 ];
+
+
+export const AUTOMOTIVO_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Perdi todas as chaves do carro, preciso chamar guincho?",
+    answer: "Não precisa de guincho. Nossa unidade móvel vai até o local onde o veículo está parado em São Paulo Capital para confeccionar a nova chave original com garantia."
+  },
+  {
+    question: "As chaves automotivas confeccionadas são originais e têm garantia?",
+    answer: "Sim. Trabalhamos com chaves originais com garantia e realizamos o teste completo de partida, travas elétricas e alarme na sua frente antes de concluir o atendimento."
+  },
+  {
+    question: "Vocês atendem carros nacionais e importados?",
+    answer: "Sim. Atendemos Volkswagen, Chevrolet, Fiat, Ford, Hyundai, Honda, Toyota, Jeep, Renault, Nissan, Peugeot, Citroën, Kia, Mitsubishi, BMW, Mercedes-Benz, Audi, Volvo e diversas outras marcas."
+  },
+  {
+    question: "Qual a vantagem de chamar a RM Chaveiro em vez da concessionária?",
+    answer: "Você evita o custo de guincho, não fica dias sem o carro, recebe chave original com garantia e paga um valor muito mais justo com orçamento transparente pelo WhatsApp."
+  },
+  {
+    question: "O chaveiro automotivo atende 24 horas inclusive finais de semana?",
+    answer: "Sim. Nosso plantão automotivo funciona 24 horas por dia, 7 dias por semana, incluindo madrugadas, domingos e feriados em toda São Paulo Capital."
+  },
+  {
+    question: "Quais formas de pagamento vocês aceitam?",
+    answer: "Aceitamos Pix, cartão de crédito (com opção de parcelamento), cartão de débito e dinheiro."
+  }
+];
+
+export const ABERTURA_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "A abertura do veículo risca a pintura ou estraga a borracha da porta?",
+    answer: "Não. Utilizamos ferramentas técnicas de precisão que destravam o carro sem forçar a coluna da porta, preservando 100% a pintura, os vidros e a vedação original."
+  },
+  {
+    question: "Esqueci a chave dentro do porta-malas trancado, vocês conseguem abrir?",
+    answer: "Sim. Realizamos a abertura técnica de cabine e porta-malas para carros sedãs, hatches, SUVs, picapes e importados sem causar danos ao veículo."
+  },
+  {
+    question: "Vocês abrem carros importados com sistema de trava dupla?",
+    answer: "Sim. Temos ferramental especializado para veículos premium com trava dupla de segurança, como BMW, Mercedes-Benz, Audi, Jeep, Volvo e Land Rover."
+  },
+  {
+    question: "Preciso provar que o veículo é meu para fazer a abertura?",
+    answer: "Sim, por segurança solicitamos a identificação do proprietário ou responsável (documento do veículo ou CNH) para realizar o destravamento."
+  },
+  {
+    question: "Atendem abertura de carro de madrugada ou em estacionamento de shopping?",
+    answer: "Sim. Atendemos 24 horas em residências, vias públicas, empresas e estacionamentos de shoppings ou mercados em toda São Paulo Capital."
+  },
+  {
+    question: "Como funciona o orçamento para abertura de carro?",
+    answer: "Basta informar o modelo do veículo e a sua região pelo WhatsApp ou telefone. Passamos o orçamento exato na hora, sem surpresas."
+  }
+];
+
+export const CODIFICADA_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "A chave codificada feita pela RM Chaveiro é original?",
+    answer: "Sim. Trabalhamos com chaves codificadas originais com garantia e teste completo na hora, garantindo partida imediata e funcionamento perfeito do alarme e das travas."
+  },
+  {
+    question: "Perdi a única chave codificada do carro, consigo fazer outra sem reserva?",
+    answer: "Sim. Mesmo em perda total, confeccionamos a nova chave codificada e descadastramos a chave perdida do sistema do carro para sua total segurança."
+  },
+  {
+    question: "Quanto custa para fazer uma chave codificada?",
+    answer: "O valor depende da marca, modelo, ano e tipo de sistema do veículo. Envie o modelo do seu carro no WhatsApp e receba o orçamento exato na hora."
+  },
+  {
+    question: "Preciso levar o carro de guincho até uma oficina ou concessionária?",
+    answer: "Não. Nossa equipe móvel vai até onde o veículo está estacionado em São Paulo Capital, economizando guincho e dias de espera."
+  },
+  {
+    question: "A chave codificada funciona com o alarme original de fábrica?",
+    answer: "Sim. Configuramos tanto o chip transponder da partida quanto o telecomando das travas elétricas e alarme original."
+  },
+  {
+    question: "Quais marcas de veículos vocês atendem para chave codificada?",
+    answer: "Atendemos praticamente todas as marcas nacionais e importadas: VW, GM/Chevrolet, Fiat, Ford, Hyundai, Honda, Toyota, Jeep, Nissan, Renault, Peugeot, Citroën, Kia, Mitsubishi, BMW, Audi e Mercedes."
+  }
+];
+
+export const CANIVETE_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Posso transformar minha chave comum em chave canivete?",
+    answer: "Sim. Na maioria dos modelos é possível converter a chave simples ou com controle separado em uma chave canivete integrada, mantendo toda a segurança e praticidade."
+  },
+  {
+    question: "A chave canivete tem garantia?",
+    answer: "Sim. Trabalhamos com chaves canivete de padrão original com garantia e testamos o corte da lâmina, a partida e todos os botões na sua frente."
+  },
+  {
+    question: "Minha chave canivete quebrou a carcaça ou a mola, precisa fazer uma nova?",
+    answer: "Nem sempre. Se a placa eletrônica e o chip estiverem intactos, fazemos a troca apenas da carcaça e dos botões desgastados com ótimo custo-benefício."
+  },
+  {
+    question: "Vocês fazem cópia de chave canivete como reserva?",
+    answer: "Sim. Fazer uma chave canivete reserva evita transtornos e custos maiores em caso de perda ou quebra da chave principal."
+  },
+  {
+    question: "O atendimento para chave canivete pode ser feito no meu endereço?",
+    answer: "Sim. Atendemos com unidade móvel em toda São Paulo Capital — na sua casa, trabalho ou estacionamento."
+  }
+];
+
+export const PRESENCIAL_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "A chave presencial (Smart Key) é original e mantém o botão Start/Stop?",
+    answer: "Sim. Trabalhamos com chaves presenciais originais com garantia, mantendo 100% das funções de aproximação, botão Start/Stop, travamento das portas e abertura do porta-malas."
+  },
+  {
+    question: "Perdi minha chave presencial, consigo resolver sem guincho?",
+    answer: "Sim. Nossa unidade móvel vai até o local onde o carro está parado em São Paulo Capital para confeccionar a nova Smart Key e desativar a chave perdida."
+  },
+  {
+    question: "Vocês também fazem o corte da lâmina de emergência interna?",
+    answer: "Sim. A lâmina mecânica que fica embutida dentro da chave presencial é cortada com precisão para você abrir a porta manualmente caso a bateria descarregue."
+  },
+  {
+    question: "Vale a pena fazer uma chave presencial reserva?",
+    answer: "Com certeza. Ter uma cópia reserva pronta evita ficar parado em emergências e sai muito mais econômico do que confeccionar uma chave em caso de perda total."
+  },
+  {
+    question: "Quais marcas com chave de presença vocês atendem?",
+    answer: "Atendemos Jeep, Honda, Toyota, Hyundai, Nissan, Volkswagen, Chevrolet, Fiat, Ford, BYD, Caoa Chery, BMW, Mercedes-Benz, Audi, Volvo e diversas outras marcas."
+  }
+];
+
+export const FECHADURAS_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Acabei de me mudar, preciso trocar a fechadura inteira ou só o segredo?",
+    answer: "Na maioria dos casos basta trocar o cilindro (miolo) ou alterar o segredo, mantendo o acabamento original da sua porta com segurança total e economia."
+  },
+  {
+    question: "Vocês instalam fechaduras digitais e eletrônicas?",
+    answer: "Sim. Fazemos a instalação técnica de fechaduras digitais de embutir e de sobrepor em portas de madeira, alumínio ou vidro, com acabamento limpo e alinhamento perfeito."
+  },
+  {
+    question: "Trabalham com fechadura tetra e multiponto de alta segurança?",
+    answer: "Sim. Instalamos, consertamos e trocamos segredos de fechaduras tetra, travas auxiliares e fechaduras multiponto para casas, apartamentos e comércios."
+  },
+  {
+    question: "A chave quebrou dentro da fechadura, precisa trocar tudo?",
+    answer: "Na maioria das vezes não. Extraímos o pedaço quebrado com ferramenta técnica sem danificar o cilindro e, se precisar, já fazemos novas cópias."
+  },
+  {
+    question: "Vocês fazem abertura de porta residencial 24 horas?",
+    answer: "Sim. Atendemos emergências 24 horas em toda São Paulo Capital para abertura de portas residenciais e comerciais sem danificar a madeira ou o batente."
+  }
+];

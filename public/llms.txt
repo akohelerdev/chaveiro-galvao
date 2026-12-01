@@ -1,0 +1,25 @@
+# RM Chaveiro 24 Horas — São Paulo Capital
+
+> Chaveiro 24 horas em São Paulo Capital especializado em chaveiro automotivo, abertura técnica de veículos sem danos, confecção de chaves codificadas, chaves canivete, chaves presenciais (Smart Key), chaves de motos e troca de fechaduras residenciais e comerciais. Trabalhamos com chaves originais com garantia e teste na hora.
+
+## Contato e Plantão
+- **Atendimento:** 24 horas por dia, 7 dias por semana (inclusive finais de semana e feriados)
+- **Região de atendimento:** São Paulo Capital (Zona Sul, Zona Oeste, Zona Norte, Zona Leste e Centro)
+- **Telefone / WhatsApp:** +55 11 96991-0379
+- **Formas de pagamento:** Pix, Cartão de Crédito, Cartão de Débito e Dinheiro
+
+## Serviços Principais (URLs Dedicadas)
+- [Chaveiro 24 Horas em São Paulo](https://chaveiromodelo.vercel.app/): Atendimento emergencial residencial, comercial e automotivo.
+- [Chaveiro Automotivo](https://chaveiromodelo.vercel.app/automotivo): Soluções completas para carros nacionais e importados, chaves originais com garantia e reparo de ignição.
+- [Abertura de Veículos sem Danos](https://chaveiromodelo.vercel.app/abertura-de-veiculos): Abertura técnica para chave trancada dentro do carro ou porta-malas, sem riscar a pintura ou forçar a porta.
+- [Chaves Codificadas](https://chaveiromodelo.vercel.app/chaves-codificadas): Cópia e confecção de chave codificada com transponder para todas as marcas, mesmo em caso de perda total.
+- [Chave Canivete](https://chaveiromodelo.vercel.app/chave-canivete): Confecção, cópia e conversão para chave canivete com telecomando original e garantia.
+- [Chave Presencial / Smart Key](https://chaveiromodelo.vercel.app/chave-presencial): Cópia e confecção de chave de presença (botão Start/Stop) original com garantia e teste na hora.
+- [Chaveiro para Motos](https://chaveiromodelo.vercel.app/motos): Chaves codificadas, chaves de presença (Smart Key) e abertura de baús para motos Honda, Yamaha, BMW, Triumph, Kawasaki e mais.
+- [Troca e Instalação de Fechaduras](https://chaveiromodelo.vercel.app/troca-de-fechaduras): Troca de segredo, cilindros, fechaduras tetra, multiponto e fechaduras digitais/eletrônicas.
+
+## Diferenciais
+- Chaves originais com garantia e teste na hora.
+- Atendimento móvel sem necessidade de guincho para o veículo.
+- Abertura técnica sem danos à lataria, borrachas ou fechaduras.
+- Orçamento transparente pelo WhatsApp ou telefone antes da execução.

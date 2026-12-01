@@ -4,11 +4,14 @@ import {
   Phone, ShieldCheck, Car, Wrench, 
   Check, Key, Zap, Clock, MapPin
 } from 'lucide-react';
-import { COMPANY_INFO, AUTO_TESTIMONIALS } from '../data';
+import { COMPANY_INFO, AUTO_TESTIMONIALS, AUTOMOTIVO_FAQ_ITEMS } from '../data';
 import Testimonials from './Testimonials';
 import GalleryCarousel from './GalleryCarousel';
 import EmergencyLockoutBanner from './EmergencyLockoutBanner';
 import AutomotiveBrandsGrid from './AutomotiveBrandsGrid';
+import ComparisonTable from './ComparisonTable';
+import FAQ from './FAQ';
+import RelatedServices from './RelatedServices';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
@@ -296,6 +299,10 @@ const AutomotivePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <ComparisonTable vehicleType="carro" />
+      <FAQ items={AUTOMOTIVO_FAQ_ITEMS} />
+      <RelatedServices currentPath="/automotivo" />
     </div>
   );
 };

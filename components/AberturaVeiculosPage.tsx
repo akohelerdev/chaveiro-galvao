@@ -5,11 +5,12 @@ import {
   Phone, ShieldCheck, Car, Wrench, 
   Check, Key, Zap, Clock
 } from 'lucide-react';
-import { COMPANY_INFO, ABERTURA_TESTIMONIALS } from '../data';
+import { COMPANY_INFO, ABERTURA_TESTIMONIALS, ABERTURA_FAQ_ITEMS } from '../data';
 import Testimonials from './Testimonials';
 import GalleryCarousel from './GalleryCarousel';
 import EmergencyLockoutBanner from './EmergencyLockoutBanner';
 import AutomotiveBrandsGrid from './AutomotiveBrandsGrid';
+import RelatedServices from './RelatedServices';
 import FAQ from './FAQ';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -299,7 +300,9 @@ const AberturaVeiculosPage: React.FC = () => {
       </section>
 
       {/* FAQ SECTION */}
-      <FAQ items={faqItems} />
+      <FAQ items={ABERTURA_FAQ_ITEMS} />
+
+      <RelatedServices currentPath="/abertura-de-veiculos" />
 
       {/* FOOTER INFO */}
       <section className="py-20 px-4 md:px-8 max-w-7xl mx-auto">

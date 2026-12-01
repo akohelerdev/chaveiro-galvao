@@ -4,10 +4,12 @@ import {
   Phone, ShieldCheck, Home, Wrench, 
   Check, Key, Zap, Clock
 } from 'lucide-react';
-import { COMPANY_INFO, FECHADURAS_TESTIMONIALS } from '../data';
+import { COMPANY_INFO, FECHADURAS_TESTIMONIALS, FECHADURAS_FAQ_ITEMS } from '../data';
 import Testimonials from './Testimonials';
 import GalleryCarousel from './GalleryCarousel';
 import HeroPhotoCard from './HeroPhotoCard';
+import FAQ from './FAQ';
+import RelatedServices from './RelatedServices';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
@@ -266,6 +268,9 @@ const FechadurasPage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <FAQ items={FECHADURAS_FAQ_ITEMS} />
+      <RelatedServices currentPath="/troca-de-fechaduras" />
     </div>
   );
 };

@@ -10,6 +10,8 @@ import FAQ from './FAQ';
 import GalleryCarousel from './GalleryCarousel';
 import EmergencyLockoutBanner from './EmergencyLockoutBanner';
 import HeroPhotoCard from './HeroPhotoCard';
+import ComparisonTable from './ComparisonTable';
+import RelatedServices from './RelatedServices';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
@@ -305,6 +307,9 @@ const MotosPage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <ComparisonTable vehicleType="moto" />
+      <RelatedServices currentPath="/motos" />
     </div>
   );
 };

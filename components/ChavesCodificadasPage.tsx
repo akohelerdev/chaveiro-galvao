@@ -4,12 +4,14 @@ import {
   Phone, ShieldCheck, Car, Wrench, 
   Check, Key, Zap, Clock
 } from 'lucide-react';
-import { COMPANY_INFO, CHAVES_TESTIMONIALS } from '../data';
+import { COMPANY_INFO, CHAVES_TESTIMONIALS, CODIFICADA_FAQ_ITEMS } from '../data';
 import Testimonials from './Testimonials';
 import GalleryCarousel from './GalleryCarousel';
 import EmergencyLockoutBanner from './EmergencyLockoutBanner';
 import FAQ from './FAQ';
 import AutomotiveBrandsGrid from './AutomotiveBrandsGrid';
+import ComparisonTable from './ComparisonTable';
+import RelatedServices from './RelatedServices';
 import { Testimonial } from '../types';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -330,8 +332,12 @@ const ChavesCodificadasPage: React.FC = () => {
         </div>
       </section>
 
+      <ComparisonTable vehicleType="carro" />
+
       {/* FAQ SECTION */}
-      <FAQ items={faqItems} />
+      <FAQ items={CODIFICADA_FAQ_ITEMS} />
+
+      <RelatedServices currentPath="/chaves-codificadas" />
 
       {/* FOOTER INFO */}
       <section className="py-20 px-4 md:px-8 max-w-7xl mx-auto">
