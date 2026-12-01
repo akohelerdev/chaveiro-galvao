@@ -112,7 +112,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
           onMouseMove={handleMouseMove}
           onMouseUp={handleMouseUpOrLeave}
           onMouseLeave={handleMouseUpOrLeave}
-          className={`flex gap-6 overflow-x-auto hide-scrollbar pb-6 px-1 rounded-3xl snap-x ${
+          className={`flex items-start gap-6 overflow-x-auto hide-scrollbar pb-6 px-1 rounded-3xl snap-x ${
             isMouseDown ? 'cursor-grabbing scroll-auto' : 'cursor-grab scroll-smooth'
           }`}
           style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-y' }}
@@ -167,9 +167,9 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
 
                 {/* Resposta do Proprietário (Estilo Google) */}
                 {t.ownerReply && (
-                  <div className="pt-1 mb-4">
-                    <div className="bg-gray-50 rounded-2xl p-4 border border-gray-100">
-                      <div className="flex items-start gap-3 mb-2">
+                  <div className="pt-1 mb-3">
+                    <div className="bg-gray-50 rounded-2xl p-3.5 sm:p-4 border border-gray-100">
+                      <div className="flex items-start gap-3">
                         <div className="w-8 h-8 rounded-full bg-white border border-gray-200 p-1 flex items-center justify-center overflow-hidden flex-shrink-0">
                           <img 
                             src={COMPANY_INFO.logo} 
@@ -197,7 +197,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
                 )}
                 
                 {/* Footer do Card */}
-                <div className="mt-auto pt-4 sm:pt-6 border-t border-gray-100 flex items-center justify-between">
+                <div className="pt-3 sm:pt-4 border-t border-gray-100 flex items-center justify-between">
                   <div className="flex items-center gap-2 text-[#10B981] font-black text-[9px] md:text-[10px] uppercase tracking-widest">
                     <div className="bg-[#10B981]/10 p-1 rounded-full">
                       <Check className="w-2.5 h-2.5 md:w-3 md:h-3 stroke-[4px]" />
