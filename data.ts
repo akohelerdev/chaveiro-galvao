@@ -4,8 +4,8 @@ import { ServiceItem, Testimonial, Stat, FaqItem } from './types';
 
 export const COMPANY_INFO = {
   name: "Chaveiro Galvão",
-  whatsapp: "5511918669635",
-  phone: "11 91866-9635",
+  whatsapp: "5511928293017",
+  phone: "11 92829-3017",
   address: "",
   neighborhood: "São Paulo - SP",
   city: "São Paulo - SP",

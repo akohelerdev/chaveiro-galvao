@@ -214,7 +214,7 @@ function buildRouteJsonLd(route, meta) {
         '@id': `${SITE_URL}/#locksmith`,
         name: 'Chaveiro Galvão 24 Horas São Paulo',
         url: SITE_URL,
-        telephone: '+55 11 91866-9635',
+        telephone: '+55 11 92829-3017',
         image: `${SITE_URL}/logo.png`,
         priceRange: '$$',
         address: {
