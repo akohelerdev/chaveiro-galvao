@@ -72,9 +72,9 @@ const FechadurasPage: React.FC = () => {
             <div className="inline-flex items-center gap-2 bg-brand-orange text-slate-950 text-[10px] font-black uppercase tracking-[0.2em] px-3 py-1 rounded-sm mb-6 mx-auto md:mx-0">
               <Zap className="w-3 h-3 fill-current" /> Troca de Fechaduras & Segurança
             </div>
-            <h1 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black italic leading-[0.9] mb-6 uppercase tracking-tight text-white break-words">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] xl:text-6xl font-black italic leading-[1.02] mb-6 uppercase tracking-tight text-white">
               TROCA DE FECHADURAS E FECHADURA DIGITAL <br />
-              <span className="text-brand-orange">{COMPANY_INFO.city.toUpperCase()}</span>
+              <span className="text-brand-orange whitespace-nowrap">{COMPANY_INFO.city.toUpperCase()}</span>
             </h1>
             <div className="w-24 h-1 bg-brand-orange mb-6 mx-auto md:mx-0" />
             <p className="text-gray-200 text-base sm:text-lg md:text-xl font-medium max-w-xl leading-relaxed mx-auto md:mx-0 mb-8">
