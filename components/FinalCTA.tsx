@@ -23,7 +23,7 @@ const FinalCTA: React.FC = () => {
             Solução Imediata
           </h2>
           <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-xl mx-auto font-medium leading-relaxed">
-            Nossos especialistas estão de plantão. Atendimento emergencial rápido, seguro e com alta tecnologia em São Paulo capital.
+            Nossos especialistas estão de plantão. Atendimento emergencial rápido, seguro e com alta tecnologia em São Paulo - SP.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

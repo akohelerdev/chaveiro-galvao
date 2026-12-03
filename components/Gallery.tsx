@@ -172,7 +172,7 @@ const Gallery: React.FC = () => {
               touchAction: 'pan-x pan-y'
             }}
           >
-            {GALLERY_IMAGES.map((img, index) => {
+            {[...GALLERY_IMAGES.slice(4), ...GALLERY_IMAGES.slice(0, 4)].map((img, index) => {
               let sanitizedSrc = img;
               try {
                 sanitizedSrc = decodeURI(img).replace(/ /g, '%20');

@@ -17,4 +17,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://chaveiromodelo.vercel.app/sitemap.xml
+Sitemap: https://chaveirogalvao.vercel.app/sitemap.xml

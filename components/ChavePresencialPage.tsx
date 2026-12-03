@@ -28,7 +28,7 @@ const ChavePresencialPage: React.FC = () => {
     const schema = {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Chave Presencial e Smart Key em São Paulo Capital - RM Chaveiro",
+      "name": "Chave Presencial e Smart Key em São Paulo - SP - Chaveiro Galvão",
       "provider": {
         "@type": "LocalBusiness",
         "name": COMPANY_INFO.name,
@@ -53,7 +53,7 @@ const ChavePresencialPage: React.FC = () => {
     };
   }, []);
 
-  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent("Olá, vim do site da RM Chaveiro e preciso de um serviço de chaveiro automotivo para minha chave presencial")}`;
+  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent("Olá, vim do site da Chaveiro Galvão e preciso de um serviço de chaveiro automotivo para minha chave presencial")}`;
   const phoneLink = `tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`;
   
   const gallery = GALLERY_IMAGES;

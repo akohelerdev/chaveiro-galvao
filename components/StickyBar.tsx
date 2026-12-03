@@ -33,17 +33,13 @@ const StickyBar: React.FC = () => {
     <nav 
       className={`fixed top-0 left-0 w-full z-[60] transition-all duration-300 ease-out border-b ${
         isScrolled
-          ? 'bg-gradient-to-r from-[#1c0205]/75 via-[#38060d]/70 to-[#1c0205]/75 backdrop-blur-xl border-amber-500/25 shadow-[0_12px_36px_rgba(0,0,0,0.65),0_0_25px_rgba(180,25,45,0.25)] h-[76px] sm:h-[84px]'
-          : 'bg-gradient-to-r from-[#240307]/95 via-[#4a0912]/95 to-[#240307]/95 backdrop-blur-md border-amber-500/35 shadow-[0_6px_25px_rgba(0,0,0,0.5)] h-[84px] sm:h-[94px]'
+          ? 'bg-gradient-to-r from-[#F4F1E8]/92 via-[#E6EEF7]/92 to-[#F4F1E8]/92 backdrop-blur-xl border-amber-500/35 shadow-[0_10px_30px_rgba(0,0,0,0.45)] h-[76px] sm:h-[84px]'
+          : 'bg-gradient-to-r from-[#F6F3EB]/96 via-[#E9F0F8]/96 to-[#F6F3EB]/96 backdrop-blur-md border-amber-500/40 shadow-[0_6px_24px_rgba(0,0,0,0.35)] h-[84px] sm:h-[94px]'
       }`}
     >
       {/* Metallic edge highlight line top and bottom */}
-      <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-red-400/40 to-transparent pointer-events-none" />
-      <div className="absolute bottom-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-amber-400/50 to-transparent pointer-events-none" />
-
-      {/* Subtle ambient metallic glow reflections */}
-      <div className="absolute -top-10 left-12 w-48 h-24 bg-red-600/20 rounded-full blur-2xl pointer-events-none" />
-      <div className="absolute -top-10 right-20 w-48 h-24 bg-amber-500/10 rounded-full blur-2xl pointer-events-none" />
+      <div className="absolute top-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-[#0B2241]/25 to-transparent pointer-events-none" />
+      <div className="absolute bottom-0 inset-x-0 h-[1.5px] bg-gradient-to-r from-transparent via-amber-500/60 to-transparent pointer-events-none" />
 
       <div className="container mx-auto max-w-7xl px-4 flex justify-between items-center h-full relative z-10">
         
@@ -58,23 +54,23 @@ const StickyBar: React.FC = () => {
             <a 
               href="/"
               onClick={(e) => handleNav(e, ROUTES.HOME)} 
-              className="px-3.5 py-2 rounded-xl text-gray-200 hover:text-amber-300 font-black text-xs uppercase tracking-widest transition-all hover:bg-white/5 active:scale-95 flex items-center gap-2"
+              className="px-3.5 py-2 rounded-xl text-[#0B2241] hover:text-amber-700 font-black text-xs uppercase tracking-widest transition-all hover:bg-[#0B2241]/5 active:scale-95 flex items-center gap-2"
             >
-              <Home className="w-4 h-4 text-amber-400" /> Home
+              <Home className="w-4 h-4 text-amber-600" /> Home
             </a>
             <a 
               href={ROUTES.AUTOMOTIVO}
               onClick={(e) => handleNav(e, ROUTES.AUTOMOTIVO)} 
-              className="px-3.5 py-2 rounded-xl text-gray-200 hover:text-amber-300 font-black text-xs uppercase tracking-widest transition-all hover:bg-white/5 active:scale-95 flex items-center gap-2"
+              className="px-3.5 py-2 rounded-xl text-[#0B2241] hover:text-amber-700 font-black text-xs uppercase tracking-widest transition-all hover:bg-[#0B2241]/5 active:scale-95 flex items-center gap-2"
             >
-              <Car className="w-4 h-4 text-amber-400" /> Automotivo
+              <Car className="w-4 h-4 text-amber-600" /> Automotivo
             </a>
             <a 
               href={ROUTES.TROCA_FECHADURAS}
               onClick={(e) => handleNav(e, ROUTES.TROCA_FECHADURAS)} 
-              className="px-3.5 py-2 rounded-xl text-gray-200 hover:text-amber-300 font-black text-xs uppercase tracking-widest transition-all hover:bg-white/5 active:scale-95 flex items-center gap-2"
+              className="px-3.5 py-2 rounded-xl text-[#0B2241] hover:text-amber-700 font-black text-xs uppercase tracking-widest transition-all hover:bg-[#0B2241]/5 active:scale-95 flex items-center gap-2"
             >
-              <Wrench className="w-4 h-4 text-amber-400" /> Fechaduras
+              <Wrench className="w-4 h-4 text-amber-600" /> Fechaduras
             </a>
           </div>
         </div>
@@ -83,16 +79,16 @@ const StickyBar: React.FC = () => {
         <div className="flex items-center gap-2 sm:gap-3">
           <a 
             href={`tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`} 
-            className="flex items-center gap-2 bg-gradient-to-b from-[#5c0c16]/75 to-[#3b060d]/75 hover:from-[#6f101c]/90 hover:to-[#4a0811]/90 text-amber-200 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs border border-amber-400/40 hover:border-amber-400/80 shadow-[0_0_15px_rgba(217,119,6,0.15)] uppercase tracking-widest transition-all active:scale-95"
+            className="flex items-center gap-2 bg-[#0B2241] hover:bg-[#13325C] text-amber-300 px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs border border-amber-400/50 hover:border-amber-400 shadow-[0_4px_14px_rgba(11,34,65,0.2)] uppercase tracking-widest transition-all active:scale-95"
             aria-label="Ligar para o chaveiro"
           >
-            <Phone className="w-4 h-4 text-amber-400 fill-amber-400/30" />
+            <Phone className="w-4 h-4 text-amber-400 fill-amber-400/20" />
             <span className="hidden sm:inline">LIGAR</span>
           </a>
 
           <a 
             href={whatsappLink} 
-            className="flex items-center gap-2 bg-gradient-to-r from-[#22c55e] to-[#16a34a] hover:from-[#25d366] hover:to-[#1ebb5b] text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs shadow-[0_0_20px_rgba(34,197,94,0.35)] ring-1 ring-amber-400/30 uppercase tracking-widest hover:scale-105 active:scale-95 transition-all"
+            className="flex items-center gap-2 bg-gradient-to-r from-[#22c55e] to-[#16a34a] hover:from-[#25d366] hover:to-[#1ebb5b] text-white px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-2xl font-black text-xs shadow-[0_4px_18px_rgba(34,197,94,0.35)] uppercase tracking-widest hover:scale-105 active:scale-95 transition-all"
             aria-label="Chamar chaveiro no WhatsApp"
           >
             <WhatsAppIcon className="w-4 h-4 sm:w-5 sm:h-5 fill-current" />

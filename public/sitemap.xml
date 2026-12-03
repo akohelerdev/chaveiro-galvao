@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://chaveiromodelo.vercel.app/</loc>
+    <loc>https://chaveirogalvao.vercel.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/automotivo</loc>
+    <loc>https://chaveirogalvao.vercel.app/automotivo</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/abertura-de-veiculos</loc>
+    <loc>https://chaveirogalvao.vercel.app/abertura-de-veiculos</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/chaves-codificadas</loc>
+    <loc>https://chaveirogalvao.vercel.app/chaves-codificadas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/chave-canivete</loc>
+    <loc>https://chaveirogalvao.vercel.app/chave-canivete</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/chave-presencial</loc>
+    <loc>https://chaveirogalvao.vercel.app/chave-presencial</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/motos</loc>
+    <loc>https://chaveirogalvao.vercel.app/motos</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://chaveiromodelo.vercel.app/troca-de-fechaduras</loc>
+    <loc>https://chaveirogalvao.vercel.app/troca-de-fechaduras</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

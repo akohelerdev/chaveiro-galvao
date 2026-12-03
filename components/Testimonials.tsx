@@ -98,7 +98,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ isDark = true, data = TESTI
                 </div>
                 <span className="text-base sm:text-lg font-black text-gray-300">5.0 / 5.0</span>
                 <div className="bg-brand-blue/10 text-brand-blue text-[9px] md:text-[10px] font-black px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full uppercase tracking-widest border border-brand-blue/20">
-                  Empresa Recomendada em São Paulo Capital
+                  Empresa Recomendada em São Paulo - SP
                 </div>
               </div>
             </div>

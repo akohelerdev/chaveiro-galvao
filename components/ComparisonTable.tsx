@@ -43,7 +43,7 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ vehicleType = 
             <ShieldCheck className="w-4 h-4" /> Comparativo Direto
           </span>
           <h2 id="comparison-heading" className="text-2xl sm:text-3xl md:text-4xl font-black uppercase text-white tracking-tight">
-            Por que escolher a <span className="text-brand-orange">RM Chaveiro</span> em vez da Concessionária?
+            Por que escolher a <span className="text-brand-orange">Chaveiro Galvão</span> em vez da Concessionária?
           </h2>
           <p className="text-gray-300 text-base md:text-lg mt-3 max-w-2xl mx-auto">
             Mesma qualidade de chave original com garantia, sem gastar com guincho e sem ficar dias sem {isMoto ? 'sua moto' : 'seu veículo'}.
@@ -58,7 +58,7 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ vehicleType = 
                   Critério
                 </th>
                 <th className="p-4 md:p-5 text-xs md:text-sm font-black uppercase tracking-wider text-brand-orange bg-brand-orange/10 border-x border-brand-orange/20">
-                  RM Chaveiro 24h
+                  Chaveiro Galvão 24h
                 </th>
                 <th className="p-4 md:p-5 text-xs md:text-sm font-black uppercase tracking-wider text-gray-400">
                   Concessionária

@@ -28,7 +28,7 @@ const Features: React.FC = () => {
     <section id="features" className="py-24 bg-transparent relative">
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight mb-4">Por que escolher a RM Chaveiro?</h2>
+          <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tight mb-4">Por que escolher o Chaveiro Galvão?</h2>
           <p className="text-gray-400 max-w-xl mx-auto font-medium">Equipamentos de alta tecnologia e o compromisso de quem é especialista no assunto.</p>
         </div>
 

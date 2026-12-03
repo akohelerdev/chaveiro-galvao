@@ -15,7 +15,7 @@ interface EmergencyLockoutBannerProps {
 }
 
 const EmergencyLockoutBanner: React.FC<EmergencyLockoutBannerProps> = ({
-  customMessage = "Olá, preciso de atendimento da RM Chaveiro. Pode me ajudar?",
+  customMessage = "Olá, preciso de atendimento do Chaveiro Galvão. Pode me ajudar?",
   className = ""
 }) => {
   const whatsappUrl = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(customMessage)}`;

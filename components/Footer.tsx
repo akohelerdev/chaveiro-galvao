@@ -55,7 +55,7 @@ const Footer: React.FC = () => {
     switch (activeModal) {
       case 'about':
         return {
-          title: "Sobre a RM Chaveiro",
+          title: "Sobre o Chaveiro Galvão",
           content: (
             <div className="space-y-4 text-gray-700">
               <p>
@@ -127,7 +127,7 @@ const Footer: React.FC = () => {
             <BrandLogo variant="footer" />
           </div>
           <p className="text-center max-w-lg text-gray-400 font-medium text-sm sm:text-base">
-            Referência em São Paulo capital para serviços de chaveiro com excelência, rapidez e total segurança 24 horas.
+            Referência em São Paulo - SP para serviços de chaveiro com excelência, rapidez e total segurança 24 horas.
           </p>
         </div>
 
@@ -201,6 +201,14 @@ const Footer: React.FC = () => {
                   {COMPANY_INFO.phone}
                 </a>
               </li>
+              {COMPANY_INFO.addressLink && (
+                <li className="flex items-center gap-3 text-gray-300">
+                  <MapPin className="w-5 h-5 text-brand-orange flex-shrink-0" />
+                  <a href={COMPANY_INFO.addressLink} target="_blank" rel="noopener noreferrer" className="hover:text-brand-orange transition-colors font-medium text-sm">
+                    Ver no Google Meu Negócio
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
 
@@ -247,7 +255,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-500 font-bold uppercase tracking-widest gap-4">
           <div className="flex flex-col items-center md:items-start gap-2">
-            <p>© {new Date().getFullYear()} RM Chaveiro. Todos os direitos reservados.</p>
+            <p>© {new Date().getFullYear()} {COMPANY_INFO.name}. Todos os direitos reservados.</p>
             <p className="normal-case tracking-normal font-black text-[12px] mt-1">
               Feito por <a href="https://wa.me/5541999407934" target="_blank" rel="noopener noreferrer" className="text-white hover:text-brand-orange transition-all underline decoration-brand-orange decoration-2 underline-offset-4 bg-brand-orange/10 px-2 py-1 rounded">Alexandre Koheler</a>
             </p>
