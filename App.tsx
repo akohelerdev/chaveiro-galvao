@@ -15,7 +15,7 @@ import Services from './components/Services';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import Footer from './components/Footer';
 
-import { COMPANY_INFO, ROUTES } from './data';
+import { COMPANY_INFO, ROUTES, TATUAPE_WHATSAPP_MESSAGE, TATUAPE_FAQ_ITEMS } from './data';
 
 // Lazy load non-critical components
 const AutomotivePage = lazy(() => import('./components/AutomotivePage'));
@@ -33,6 +33,7 @@ const Testimonials = lazy(() => import('./components/Testimonials'));
 const FAQ = lazy(() => import('./components/FAQ'));
 const FinalCTA = lazy(() => import('./components/FinalCTA'));
 const EmergencyLockoutBanner = lazy(() => import('./components/EmergencyLockoutBanner'));
+const TatuapeSeoSection = lazy(() => import('./components/TatuapeSeoSection'));
 
 const getNormalizedPath = () => {
   const pathname = window.location.pathname.toLowerCase().split('?')[0].split('#')[0];
@@ -55,6 +56,7 @@ const App: React.FC = () => {
         'chave-presencial': ROUTES.CHAVE_PRESENCIAL,
         'motos': ROUTES.MOTOS,
         'troca-de-fechaduras': ROUTES.TROCA_FECHADURAS,
+        'chaveiro-tatuape': ROUTES.CHAVEIRO_TATUAPE,
       };
 
       if (rawHash && hashToPathMap[rawHash]) {
@@ -121,6 +123,7 @@ const App: React.FC = () => {
     const isAbertura = path === ROUTES.ABERTURA_VEICULOS || path === '/abertura-de-veiculos' || path.endsWith('/abertura-de-veiculos');
     const isMoto = path === ROUTES.MOTOS || path === '/motos' || path.endsWith('/motos');
     const isFech = path === ROUTES.TROCA_FECHADURAS || path === ROUTES.FECHADURAS || path === '/troca-de-fechaduras' || path.endsWith('/troca-de-fechaduras');
+    const isTatuape = path === ROUTES.CHAVEIRO_TATUAPE || path === '/chaveiro-tatuape' || path.endsWith('/chaveiro-tatuape');
 
     const city = COMPANY_INFO.city;
     const name = COMPANY_INFO.name;
@@ -149,6 +152,9 @@ const App: React.FC = () => {
     } else if (isAuto) {
       title = `Chaveiro Automotivo 24 Horas em ${city} | ${name}`;
       desc = `Chaveiro automotivo 24h em ${city}. Carros nacionais ou importados. Chaves codificadas, presença, canivete e abertura técnica sem danos no local.`;
+    } else if (isTatuape) {
+      title = `Chaveiro Tatuapé 24 Horas | Chaveiro no Tatuapé SP - ${name}`;
+      desc = `Chaveiro Tatuapé 24 horas em São Paulo SP. Chaveiro automotivo no Tatuapé, abertura de portas e carros sem danos, cópia de chaves e atendimento perto do Shopping Tatuapé.`;
     }
 
     document.title = title;
@@ -187,6 +193,7 @@ const App: React.FC = () => {
   const isAberturaVeiculos = cleanPath === ROUTES.ABERTURA_VEICULOS || cleanPath === '/abertura-de-veiculos' || cleanPath.endsWith('/abertura-de-veiculos');
   const isMotos = cleanPath === ROUTES.MOTOS || cleanPath === '/motos' || cleanPath.endsWith('/motos');
   const isFechaduras = cleanPath === ROUTES.TROCA_FECHADURAS || cleanPath === ROUTES.FECHADURAS || cleanPath === '/troca-de-fechaduras' || cleanPath.endsWith('/troca-de-fechaduras');
+  const isChaveiroTatuape = cleanPath === ROUTES.CHAVEIRO_TATUAPE || cleanPath === '/chaveiro-tatuape' || cleanPath.endsWith('/chaveiro-tatuape');
 
   return (
     <LazyMotion features={loadFeatures}>
@@ -198,7 +205,7 @@ const App: React.FC = () => {
         </div>
 
         <div className="relative z-10">
-          <StickyBar />
+          <StickyBar whatsappMessage={isChaveiroTatuape ? TATUAPE_WHATSAPP_MESSAGE : undefined} />
           
           <main>
             {isChavesCodificadas ? (
@@ -241,6 +248,53 @@ const App: React.FC = () => {
               <Suspense fallback={<div className="min-h-screen bg-[#030712] flex items-center justify-center"><div className="w-10 h-10 border-4 border-brand-orange border-t-transparent rounded-full animate-spin"></div></div>}>
                 <FechadurasPage />
               </Suspense>
+            ) : isChaveiroTatuape ? (
+              /* CHAVEIRO TATUAPÉ (CÓPIA FIEL DA HOME + SEO TATUAPÉ) */
+              <>
+                <Hero
+                  cityLabel="TATUAPÉ - SP"
+                  whatsappMessage={TATUAPE_WHATSAPP_MESSAGE}
+                  proofLocationText="Atendimento no Tatuapé - SP"
+                />
+                <Suspense fallback={<div className="min-h-[600px] py-20 bg-transparent flex items-center justify-center"><div className="w-8 h-8 border-4 border-brand-orange border-t-transparent rounded-full animate-spin"></div></div>}>
+                  <div className="contain-content-chunk">
+                    <Testimonials className="pt-6 pb-12 md:pt-10 md:pb-16" />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <AutomotiveBrandsGrid 
+                      title="TODOS OS MODELOS" 
+                      subtitle="ATENDEMOS TODAS AS MONTADORAS" 
+                    />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <Gallery />
+                  </div>
+                  <EmergencyLockoutBanner customMessage={TATUAPE_WHATSAPP_MESSAGE} />
+                  <div className="contain-content-chunk">
+                    <Services whatsappMessageOverride={TATUAPE_WHATSAPP_MESSAGE} />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <Features />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <HowItWorks />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <MapSection
+                      cityTitle="Atendemos no Tatuapé e Toda São Paulo - SP"
+                      mapQuery="Tatuape+Sao+Paulo+SP+Brasil"
+                    />
+                  </div>
+                  <div className="contain-content-chunk">
+                    <TatuapeSeoSection />
+                  </div>
+                  <FAQ items={TATUAPE_FAQ_ITEMS} />
+                  <FinalCTA
+                    whatsappMessage={TATUAPE_WHATSAPP_MESSAGE}
+                    regionText="no Tatuapé - São Paulo - SP"
+                  />
+                </Suspense>
+              </>
             ) : (
               /* HOME PAGE / RESIDENCIAL */
               <>
@@ -279,7 +333,7 @@ const App: React.FC = () => {
           </main>
 
           <Footer />
-          <FloatingWhatsApp />
+          <FloatingWhatsApp whatsappMessage={isChaveiroTatuape ? TATUAPE_WHATSAPP_MESSAGE : undefined} />
         </div>
       </div>
     </LazyMotion>

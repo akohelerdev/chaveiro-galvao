@@ -10,8 +10,12 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const StickyBar: React.FC = () => {
-  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(COMPANY_INFO.whatsappMessage)}`;
+interface StickyBarProps {
+  whatsappMessage?: string;
+}
+
+const StickyBar: React.FC<StickyBarProps> = ({ whatsappMessage = COMPANY_INFO.whatsappMessage }) => {
+  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
   const [isScrolled, setIsScrolled] = useState<boolean>(false);
 
   useEffect(() => {

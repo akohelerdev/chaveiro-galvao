@@ -201,6 +201,30 @@ const ROUTE_META = {
         a: 'Sim. Realizamos instalação técnica de fechaduras digitais de embutir e de sobrepor com acabamento limpo.'
       }
     ]
+  },
+  'chaveiro-tatuape': {
+    title: 'Chaveiro Tatuapé 24 Horas | Chaveiro no Tatuapé SP - Chaveiro Galvão',
+    description: 'Chaveiro Tatuapé 24 horas em São Paulo SP. Chaveiro automotivo no Tatuapé, abertura de portas e carros sem danos, cópia de chaves e atendimento perto do Shopping Tatuapé.',
+    serviceName: 'Chaveiro 24 Horas no Tatuapé - São Paulo SP',
+    breadcrumbName: 'Chaveiro Tatuapé',
+    faqs: [
+      {
+        q: 'Vocês têm chaveiro no Tatuapé 24 horas aberto agora?',
+        a: 'Sim! O Chaveiro Galvão atua como chaveiro tatuapé são paulo em plantão 24 horas, inclusive de madrugada, domingos e feriados.'
+      },
+      {
+        q: 'Vocês atendem chaveiro tatuape perto de mim dentro de 400 m ou 800 m?',
+        a: 'Sim. Com unidades móveis na região, atendemos chaveiro tatuape dentro de 400 m e 800 m em todo o bairro, incluindo Praça Silvio Romero, Metrô Tatuapé, Carrão e Anália Franco.'
+      },
+      {
+        q: 'Fazem atendimento de chaveiro no Shopping Tatuapé?',
+        a: 'Sim. Atuamos como chaveiro shopping tatuapé (Shopping Metrô Tatuapé e Boulevard Tatuapé) para abertura sem danos e confecção de nova chave no local.'
+      },
+      {
+        q: 'Vocês são chaveiro automotivo no Tatuapé para carros nacionais e importados?',
+        a: 'Sim. Fazemos abertura técnica sem danos, chave codificada, chave canivete e chave presencial (Smart Key) para todas as marcas no Tatuapé.'
+      }
+    ]
   }
 };
 

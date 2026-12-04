@@ -15,8 +15,11 @@ export const COMPANY_INFO = {
   logo: "/logo.png"
 };
 
+export const TATUAPE_WHATSAPP_MESSAGE = "Olá! Gostaria de um serviço de chaveiro no Tatuapé, pode me ajudar agora?";
+
 export const ROUTES = {
   HOME: '/',
+  CHAVEIRO_TATUAPE: '/chaveiro-tatuape',
   AUTOMOTIVO: '/automotivo',
   AUTOMOTIVE: '/automotivo',
   ABERTURA_VEICULOS: '/abertura-de-veiculos',
@@ -454,5 +457,32 @@ export const FECHADURAS_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Vocês fazem abertura de porta residencial 24 horas?",
     answer: "Sim. Atendemos emergências 24 horas em toda São Paulo Capital para abertura de portas residenciais e comerciais sem danificar a madeira ou o batente."
+  }
+];
+
+export const TATUAPE_FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "Vocês têm chaveiro no Tatuapé 24 horas aberto agora?",
+    answer: "Sim! O Chaveiro Galvão atua como chaveiro tatuapé são paulo em regime de plantão 24 horas, inclusive de madrugada, domingos e feriados. Se você procura por chaveiro tatuape abertos agora ou chaveiro aberto tatuapé são paulo, nossa equipe móvel já está pronta para sair até o seu endereço."
+  },
+  {
+    question: "Vocês atendem chaveiro tatuape perto de mim dentro de 400 m ou 800 m?",
+    answer: "Sim. Com unidades móveis posicionadas na região, atendemos quem pesquisa por chaveiro tatuape perto de mim, chaveiro perto de mim tatuape, chaveiro tatuape dentro de 400 m e chaveiro tatuape dentro de 800 m em todo o bairro — incluindo Praça Silvio Romero, Metrô Tatuapé, Metrô Carrão e Anália Franco."
+  },
+  {
+    question: "Fazem atendimento de chaveiro no Shopping Tatuapé?",
+    answer: "Sim! Se você trancou a chave no veículo ou perdeu a chave no estacionamento, atuamos como chaveiro shopping tatuapé (Shopping Metrô Tatuapé e Shopping Metrô Boulevard Tatuapé), realizando abertura sem danos e confecção de nova chave no próprio estacionamento."
+  },
+  {
+    question: "Vocês são chaveiro automotivo no Tatuapé para carros nacionais e importados?",
+    answer: "Sim. Somos especialista em chaveiro automotivo tatuape e chaveiro automotivo tatuapé são paulo. Realizamos abertura técnica sem riscos na lataria, cópia de chave codificada, chave canivete e chave presencial (Smart Key) para quem precisa de chaveiro carro tatuape ou chaveiro de carro tatuape."
+  },
+  {
+    question: "Qual a área coberta pelo chaveiro na região do Tatuapé?",
+    answer: "Como chaveiro 24 horas tatuapé são paulo e chaveiro 24h no tatuape, atendemos residências, condomínios, comércios e veículos em todo o bairro e arredores: Vila Gomes Cardim, Jardim Anália Franco, Parque São Jorge, Vila Carrão e Belém."
+  },
+  {
+    question: "Como solicitar orçamento com o chaveiro 24 horas Tatuapé SP?",
+    answer: "Basta chamar pelo WhatsApp ou ligar agora. Informamos o orçamento transparente na hora e aceitamos Pix, cartão de crédito, débito e dinheiro diretamente com o técnico no local."
   }
 ];

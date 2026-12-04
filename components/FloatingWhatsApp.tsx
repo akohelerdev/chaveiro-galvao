@@ -25,8 +25,12 @@ const getFormattedTime = (): string => {
   }
 };
 
-const FloatingWhatsApp: React.FC = () => {
-  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(COMPANY_INFO.whatsappMessage)}`;
+interface FloatingWhatsAppProps {
+  whatsappMessage?: string;
+}
+
+const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ whatsappMessage = COMPANY_INFO.whatsappMessage }) => {
+  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
   const phoneLink = `tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`;
   
   // Independent clock state

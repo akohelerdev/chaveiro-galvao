@@ -18,6 +18,7 @@
 - [Chave Presencial / Smart Key](https://chaveirogalvao.vercel.app/chave-presencial): Cópia e confecção de chave de presença (botão Start/Stop) original com garantia e teste na hora.
 - [Chaveiro para Motos](https://chaveirogalvao.vercel.app/motos): Chaves codificadas, chaves de presença (Smart Key) e abertura de baús para motos Honda, Yamaha, BMW, Triumph, Kawasaki e mais.
 - [Troca e Instalação de Fechaduras](https://chaveirogalvao.vercel.app/troca-de-fechaduras): Troca de segredo, cilindros, fechaduras tetra, multiponto e fechaduras digitais/eletrônicas.
+- [Chaveiro Tatuapé 24 Horas](https://chaveirogalvao.vercel.app/chaveiro-tatuape): Atendimento 24 horas no Tatuapé - SP para residências, comércios, chaveiro automotivo no Tatuapé e Shopping Tatuapé.
 
 ## Diferenciais
 - Chaves originais com garantia e teste na hora.

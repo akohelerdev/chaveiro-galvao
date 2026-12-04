@@ -174,6 +174,7 @@ const Footer: React.FC = () => {
             <div>
               <p className="text-brand-orange font-bold text-[10px] uppercase tracking-wider mb-2">Atendimento Regional</p>
               <ul className="space-y-2 text-gray-400">
+                <li><a href="/chaveiro-tatuape" className="hover:text-white transition-colors font-semibold text-amber-400">Chaveiro Tatuapé 24h</a></li>
                 <li><span className="text-gray-300 font-medium">São Paulo Capital</span></li>
                 <li><span className="text-gray-300 font-medium">Grande São Paulo</span></li>
                 <li><span className="text-gray-300 font-medium">Atendimento Rápido no Local</span></li>

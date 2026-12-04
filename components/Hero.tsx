@@ -9,8 +9,18 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const Hero: React.FC = () => {
-  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(COMPANY_INFO.whatsappMessage)}`;
+interface HeroProps {
+  cityLabel?: string;
+  whatsappMessage?: string;
+  proofLocationText?: string;
+}
+
+const Hero: React.FC<HeroProps> = ({
+  cityLabel,
+  whatsappMessage = COMPANY_INFO.whatsappMessage,
+  proofLocationText = "Atendimento em toda SP"
+}) => {
+  const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
   const phoneLink = `tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`;
 
   return (
@@ -36,7 +46,7 @@ const Hero: React.FC = () => {
                 CHAVEIRO 24 HORAS
               </span>
               <span className="block text-amber-400">
-                {COMPANY_INFO.city.toUpperCase()}
+                {(cityLabel || COMPANY_INFO.city).toUpperCase()}
               </span>
             </h1>
 
@@ -69,7 +79,7 @@ const Hero: React.FC = () => {
             <div className="mt-8 flex flex-wrap gap-4 justify-center lg:justify-start text-xs text-gray-300">
               <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-400" /> Abertura sem riscos à lataria</span>
               <span className="flex items-center gap-1.5"><Key className="w-4 h-4 text-amber-400" /> Cópia com garantia</span>
-              <span className="flex items-center gap-1.5"><MapPin className="w-4 h-4 text-blue-400" /> Atendimento em toda SP</span>
+              <span className="flex items-center gap-1.5"><MapPin className="w-4 h-4 text-blue-400" /> {proofLocationText}</span>
             </div>
           </div>
 

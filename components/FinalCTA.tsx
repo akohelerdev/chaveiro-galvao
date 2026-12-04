@@ -9,8 +9,16 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const FinalCTA: React.FC = () => {
-    const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(COMPANY_INFO.whatsappMessage)}`;
+interface FinalCTAProps {
+  whatsappMessage?: string;
+  regionText?: string;
+}
+
+const FinalCTA: React.FC<FinalCTAProps> = ({
+  whatsappMessage = COMPANY_INFO.whatsappMessage,
+  regionText = "em São Paulo - SP"
+}) => {
+    const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
     <section className="py-24 bg-transparent text-center relative overflow-hidden">
@@ -23,7 +31,7 @@ const FinalCTA: React.FC = () => {
             Solução Imediata
           </h2>
           <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-xl mx-auto font-medium leading-relaxed">
-            Nossos especialistas estão de plantão. Atendimento emergencial rápido, seguro e com alta tecnologia em São Paulo - SP.
+            Nossos especialistas estão de plantão. Atendimento emergencial rápido, seguro e com alta tecnologia {regionText}.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

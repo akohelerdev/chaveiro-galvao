@@ -13,9 +13,10 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 interface ServicesProps {
   city?: string;
+  whatsappMessageOverride?: string;
 }
 
-const Services: React.FC<ServicesProps> = ({ city }) => {
+const Services: React.FC<ServicesProps> = ({ city, whatsappMessageOverride }) => {
   const handleInternalNav = (e: React.MouseEvent, path: string) => {
     e.stopPropagation();
     navigateTo(path);
@@ -26,7 +27,7 @@ const Services: React.FC<ServicesProps> = ({ city }) => {
       <div className="container mx-auto px-4 max-w-7xl relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
           {SERVICES.map((service, index) => {
-             const serviceMsg = service.whatsappMessage;
+             const serviceMsg = whatsappMessageOverride || service.whatsappMessage;
              const whatsappLink = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent(serviceMsg)}`;
              const isSpecialTech = service.id === 2 || service.id === 11; // Chaveiro Automotivo & Abertura Técnica
 
