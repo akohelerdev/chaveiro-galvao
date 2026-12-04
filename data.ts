@@ -463,26 +463,26 @@ export const FECHADURAS_FAQ_ITEMS: FaqItem[] = [
 export const TATUAPE_FAQ_ITEMS: FaqItem[] = [
   {
     question: "Vocês têm chaveiro no Tatuapé 24 horas aberto agora?",
-    answer: "Sim! O Chaveiro Galvão atua como chaveiro tatuapé são paulo em regime de plantão 24 horas, inclusive de madrugada, domingos e feriados. Se você procura por chaveiro tatuape abertos agora ou chaveiro aberto tatuapé são paulo, nossa equipe móvel já está pronta para sair até o seu endereço."
+    answer: "Sim! O Chaveiro Galvão atende no Tatuapé e em toda São Paulo em regime de plantão 24 horas, inclusive de madrugada, domingos e feriados. Se você precisa de um chaveiro aberto agora na região, nossa unidade móvel já está pronta para atendimento imediato."
   },
   {
-    question: "Vocês atendem chaveiro tatuape perto de mim dentro de 400 m ou 800 m?",
-    answer: "Sim. Com unidades móveis posicionadas na região, atendemos quem pesquisa por chaveiro tatuape perto de mim, chaveiro perto de mim tatuape, chaveiro tatuape dentro de 400 m e chaveiro tatuape dentro de 800 m em todo o bairro — incluindo Praça Silvio Romero, Metrô Tatuapé, Metrô Carrão e Anália Franco."
+    question: "Qual o raio de atendimento no Tatuapé e arredores?",
+    answer: "Mantemos equipes móveis posicionadas estrategicamente próximas à Praça Silvio Romero, Radial Leste, Av. Celso Garcia, Metrô Tatuapé e Metrô Carrão para atender chamados num raio próximo de 400 m a 800 m das principais vias do bairro, além de Vila Gomes Cardim, Jardim Anália Franco e Parque São Jorge."
   },
   {
-    question: "Fazem atendimento de chaveiro no Shopping Tatuapé?",
-    answer: "Sim! Se você trancou a chave no veículo ou perdeu a chave no estacionamento, atuamos como chaveiro shopping tatuapé (Shopping Metrô Tatuapé e Shopping Metrô Boulevard Tatuapé), realizando abertura sem danos e confecção de nova chave no próprio estacionamento."
+    question: "Vocês fazem atendimento de chaveiro no Shopping Tatuapé?",
+    answer: "Sim! Se você trancou a chave dentro do carro ou perdeu a chave no estacionamento, atendemos no Shopping Metrô Tatuapé e no Shopping Metrô Boulevard Tatuapé com abertura técnica sem danos e confecção de nova chave no próprio local."
   },
   {
     question: "Vocês são chaveiro automotivo no Tatuapé para carros nacionais e importados?",
-    answer: "Sim. Somos especialista em chaveiro automotivo tatuape e chaveiro automotivo tatuapé são paulo. Realizamos abertura técnica sem riscos na lataria, cópia de chave codificada, chave canivete e chave presencial (Smart Key) para quem precisa de chaveiro carro tatuape ou chaveiro de carro tatuape."
+    answer: "Sim. Somos especialistas em chaveiro automotivo no Tatuapé para veículos nacionais e importados. Realizamos abertura sem riscos na pintura, cópia de chave codificada, chave canivete e chave presencial (Smart Key) sem precisar chamar guincho."
   },
   {
-    question: "Qual a área coberta pelo chaveiro na região do Tatuapé?",
-    answer: "Como chaveiro 24 horas tatuapé são paulo e chaveiro 24h no tatuape, atendemos residências, condomínios, comércios e veículos em todo o bairro e arredores: Vila Gomes Cardim, Jardim Anália Franco, Parque São Jorge, Vila Carrão e Belém."
+    question: "Fazem abertura de porta e troca de fechadura residencial no Tatuapé SP?",
+    answer: "Sim. Atendemos casas, apartamentos e comércios no Tatuapé para abertura técnica de portas sem danificar a madeira ou o batente, troca de segredo após mudança e instalação de fechaduras digitais, tetra e multiponto."
   },
   {
-    question: "Como solicitar orçamento com o chaveiro 24 horas Tatuapé SP?",
-    answer: "Basta chamar pelo WhatsApp ou ligar agora. Informamos o orçamento transparente na hora e aceitamos Pix, cartão de crédito, débito e dinheiro diretamente com o técnico no local."
+    question: "Como funciona o orçamento e pagamento no Tatuapé?",
+    answer: "Basta clicar no botão do WhatsApp ou ligar informando sua localização no Tatuapé e o tipo de serviço. Passamos o orçamento transparente na hora e aceitamos Pix, cartão de crédito, débito e dinheiro diretamente com o técnico."
   }
 ];

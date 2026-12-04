@@ -210,15 +210,15 @@ const ROUTE_META = {
     faqs: [
       {
         q: 'Vocês têm chaveiro no Tatuapé 24 horas aberto agora?',
-        a: 'Sim! O Chaveiro Galvão atua como chaveiro tatuapé são paulo em plantão 24 horas, inclusive de madrugada, domingos e feriados.'
+        a: 'Sim! O Chaveiro Galvão atende no Tatuapé e em toda São Paulo em regime de plantão 24 horas, inclusive de madrugada, domingos e feriados.'
       },
       {
-        q: 'Vocês atendem chaveiro tatuape perto de mim dentro de 400 m ou 800 m?',
-        a: 'Sim. Com unidades móveis na região, atendemos chaveiro tatuape dentro de 400 m e 800 m em todo o bairro, incluindo Praça Silvio Romero, Metrô Tatuapé, Carrão e Anália Franco.'
+        q: 'Qual o raio de atendimento no Tatuapé e arredores?',
+        a: 'Mantemos equipes móveis próximas à Praça Silvio Romero, Radial Leste, Av. Celso Garcia, Metrô Tatuapé e Metrô Carrão para atender chamados num raio de 400 m a 800 m das principais vias do bairro.'
       },
       {
-        q: 'Fazem atendimento de chaveiro no Shopping Tatuapé?',
-        a: 'Sim. Atuamos como chaveiro shopping tatuapé (Shopping Metrô Tatuapé e Boulevard Tatuapé) para abertura sem danos e confecção de nova chave no local.'
+        q: 'Vocês fazem atendimento de chaveiro no Shopping Tatuapé?',
+        a: 'Sim. Atendemos no Shopping Metrô Tatuapé e no Shopping Metrô Boulevard Tatuapé para abertura técnica sem danos e confecção de nova chave no local.'
       },
       {
         q: 'Vocês são chaveiro automotivo no Tatuapé para carros nacionais e importados?',
