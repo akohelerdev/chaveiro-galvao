@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
-    <!-- Google tag (gtag.js) -->
+    <!-- Google tag (gtag.js) - V7 -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.googleadservices.com" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18568207484"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -10,16 +12,24 @@
       gtag('config', 'AW-18568207484');
 
       (function () {
-        var SEND_TO = 'AW-18568207484/D1tECJz95cUdEPy4gZZF';
+        var SEND_TO = 'AW-18568207484/xC64CNiQhMgdEPy4gZZF';
         var lastClick = 0;
 
         function isWhatsApp(el) {
+          if (el && el.nodeType === 3) el = el.parentElement;
           if (!el || el.nodeType !== 1) return null;
           var node = el.closest('a, button, [data-whatsapp], [data-href], [data-whatsapp-url], [data-whatsapp-link]');
           if (!node) return null;
           var url = node.getAttribute('href') || node.getAttribute('data-whatsapp') || node.getAttribute('data-href') || node.getAttribute('data-whatsapp-url') || node.getAttribute('data-whatsapp-link') || '';
           var lower = url.toLowerCase();
-          if (lower.indexOf('wa.me/') !== -1 || lower.indexOf('api.whatsapp.com/') !== -1 || lower.indexOf('web.whatsapp.com/') !== -1 || lower.indexOf('whatsapp://') !== -1 || node.getAttribute('data-whatsapp') === 'true') {
+          if (
+            lower.indexOf('wa.me/') !== -1 ||
+            lower.indexOf('api.whatsapp.com/') !== -1 ||
+            lower.indexOf('web.whatsapp.com/') !== -1 ||
+            lower.indexOf('whatsapp.com/send') !== -1 ||
+            lower.indexOf('whatsapp://') !== -1 ||
+            node.getAttribute('data-whatsapp') === 'true'
+          ) {
             return { node: node, url: url };
           }
           return null;
@@ -30,14 +40,13 @@
           if (!found) return;
 
           var now = Date.now();
-          if (now - lastClick < 1000) return;
+          if (now - lastClick < 500) return;
           lastClick = now;
 
           var isAnchor = found.node.tagName === 'A' && found.node.getAttribute('href');
           var opensNewTab = found.node.getAttribute('target') === '_blank' || e.ctrlKey || e.metaKey || e.shiftKey;
 
           if (isAnchor && !opensNewTab) {
-            // Link na mesma aba: aguarda confirmação do Google (máx 300ms) para não abortar o hit
             e.preventDefault();
             var navigated = false;
             var go = function () {
@@ -47,12 +56,10 @@
             };
             gtag('event', 'conversion', {
               send_to: SEND_TO,
-              transport_type: 'beacon',
               event_callback: go
             });
-            setTimeout(go, 300);
+            setTimeout(go, 1500);
           } else {
-            // Nova aba ou botão JS: dispara imediatamente via beacon sem bloquear nada
             gtag('event', 'conversion', {
               send_to: SEND_TO,
               transport_type: 'beacon'
